@@ -60,8 +60,3 @@ GL_NVX_gpu_memory_info
 Последняя актуальная документация доступна в каталоге [`docs/`](https://github.com/LukovDev/CGDF/tree/master/docs/)
 
 В каждом релизе, вы можете найти актуальную документацию для каждой версии фреймворка.
-
-#
-
-### Связь со мной:
-#### [Telegram](https://t.me/mr_lukov)
